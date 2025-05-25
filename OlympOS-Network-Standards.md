@@ -1,4 +1,3 @@
-# OlympOS Network Standards
 OlympOS nutzt das rednet von CCtweaked zur Kommunikation zwischen PCs
 
 Damit eine kommunikation möglich ist nutzt das Netzwerk unterschiedliche Protokolle:
